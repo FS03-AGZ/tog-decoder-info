@@ -3,7 +3,7 @@
 Öltemperaturanzeige zum Nachrüsten für ältere Fahrzeuge des VW-Konzerns,
 mit dem originalen VW-Sensor.
 
-> Dies ist die öffentliche Kurzfassung des Projekts. Code, Schaltung und Messdaten
+> Dies ist die öffentliche Kurzfassung des Projekts. Code und Messdaten
 > sind nicht öffentlich.
 
 ## Worum geht es?
@@ -31,6 +31,13 @@ Eine kleine Mikrocontroller-Schaltung sitzt zwischen Sensor und Anzeige:
    oder über ein **analoges Anzeigeinstrument**.
 
 So lässt sich der originale VW-Sensor auch in den frühen Baujahren nutzen.
+
+## Schaltplan
+
+Der aktuelle Versuchsaufbau auf dem Steckbrett, mit dem das Sensorsignal gemessen
+und entschlüsselt wird. Das ist noch nicht die fertige Schaltung fürs Fahrzeug.
+
+![Schaltplan des Versuchsaufbaus](docs/versuchsaufbau.svg)
 
 ## Stand
 

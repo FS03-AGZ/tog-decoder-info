@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <style>
+    .h { font-size: 17px; font-weight: 700; fill: #102027; }
+    .t { font-size: 14px; fill: #263238; }
+    .s { font-size: 12.5px; fill: #546e7a; }
+    .p { font-size: 13px; font-weight: 600; fill: #263238; }
+    .box { fill: #f5f7fa; stroke: #37474f; stroke-width: 2; }
+    .w { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .v12 { stroke: #d32f2f; }
+    .v5 { stroke: #ef6c00; }
+    .gnd { stroke: #263238; }
+    .sig { stroke: #1e88e5; }
+    .updi { stroke: #8e24aa; }
+    .tx { stroke: #2e7d32; }
+    .pin { fill: #ffffff; stroke: #37474f; stroke-width: 2; }
+    .res { fill: #ffffff; stroke: #37474f; stroke-width: 2.5; }
+  </style>
+
+  <rect width="1240" height="800" fill="#ffffff"/>
+
+  <!-- Titel -->
+  <text x="40" y="48" style="font-size:26px;font-weight:700;fill:#102027">tog-decoder – Versuchsaufbau</text>
+  <text x="40" y="74" class="s" style="font-size:14px">VW-Öltemperatur-/Ölstandsgeber (TOG) am ATtiny1616 · Stand 05.12.2026</text>
+
+  <!-- ===== Leitungen (unter den Bauteilen) ===== -->
+  <!-- 12 V: Netzteil + -> Sensor -->
+  <path class="w v12" d="M240 240 V 330"/>
+  <text x="252" y="292" class="p" style="fill:#d32f2f">+12 V</text>
+
+  <!-- GND: Netzteil − -> Masse-Schiene -->
+  <path class="w gnd" d="M120 240 V 262 H 50 V 650"/>
+
+  <!-- Sensor GND -> Masse-Schiene -->
+  <path class="w gnd" d="M190 480 V 650"/>
+
+  <!-- Signal: Sensor -> R1 -> Knoten -> Pin 3 -->
+  <path class="w sig" d="M300 440 H 390"/>
+  <path class="w sig" d="M470 440 H 690"/>
+
+  <!-- 5-V-Schiene -->
+  <path class="w v5" d="M560 110 H 1010 V 150"/>
+  <text x="660" y="100" class="p" style="fill:#ef6c00">+5 V (vom UPDI Friend)</text>
+  <!-- Pull-up R2: 5 V -> Knoten -->
+  <path class="w v5" d="M560 110 V 230"/>
+  <path class="w sig" d="M560 310 V 440"/>
+  <!-- 5 V -> Vin -->
+  <path class="w v5" d="M640 110 V 240 H 690"/>
+
+  <!-- UPDI -->
+  <path class="w updi" d="M960 240 H 890"/>
+  <!-- Serial: TX -> RXD -->
+  <path class="w tx" d="M890 460 H 960"/>
+
+  <!-- GND ATtiny, UPDI Friend, CP2102N -->
+  <path class="w gnd" d="M690 530 H 650 V 650"/>
+  <path class="w gnd" d="M1180 255 H 1205 V 650"/>
+  <path class="w gnd" d="M1130 520 V 650"/>
+
+  <!-- Masse-Schiene -->
+  <path class="w gnd" d="M50 650 H 1205"/>
+  <text x="60" y="674" class="p">GND – gemeinsame Masse (Netzteil −, Sensor, ATtiny, UPDI Friend, CP2102N)</text>
+
+  <!-- Verbindungspunkte -->
+  <circle cx="560" cy="440" r="6" fill="#1e88e5"/>
+  <circle cx="640" cy="110" r="6" fill="#ef6c00"/>
+  <circle cx="190" cy="650" r="6" fill="#263238"/>
+  <circle cx="650" cy="650" r="6" fill="#263238"/>
+  <circle cx="1130" cy="650" r="6" fill="#263238"/>
+
+  <!-- ===== Bauteile ===== -->
+  <!-- Labornetzteil -->
+  <rect class="box" x="80" y="130" width="220" height="110" rx="10"/>
+  <text x="95" y="158" class="h">Labornetzteil</text>
+  <text x="95" y="180" class="t">Wanptek DPS3010U</text>
+  <text x="95" y="200" class="s">12,00 V · Strombegrenzung 0,3 A</text>
+  <text x="120" y="230" class="p" text-anchor="middle">−</text>
+  <text x="240" y="230" class="p" text-anchor="middle">+</text>
+  <circle class="pin" cx="120" cy="240" r="6"/>
+  <circle class="pin" cx="240" cy="240" r="6"/>
+
+  <!-- Sensor -->
+  <rect class="box" x="80" y="330" width="220" height="150" rx="10"/>
+  <text x="95" y="362" class="h">VW TOG-Sensor (G266)</text>
+  <text x="95" y="384" class="t" style="font-weight:600">1J0 907 660 B</text>
+  <text x="95" y="404" class="s">Öltemperatur / Ölstand</text>
+  <text x="95" y="422" class="s">Open-Collector · ≈ 25 mA bei 12 V</text>
+  <text x="292" y="444" class="p" text-anchor="end">Signal</text>
+  <text x="190" y="470" class="p" text-anchor="middle">GND</text>
+  <circle class="pin" cx="240" cy="330" r="6"/>
+  <circle class="pin" cx="300" cy="440" r="6"/>
+  <circle class="pin" cx="190" cy="480" r="6"/>
+
+  <!-- R1 Reihenwiderstand -->
+  <rect class="res" x="390" y="428" width="80" height="24" rx="3"/>
+  <text x="430" y="418" class="p" text-anchor="middle">R1 · 1 kΩ</text>
+  <text x="430" y="472" class="s" text-anchor="middle">Reihenwiderstand</text>
+
+  <!-- R2 Pull-up -->
+  <rect class="res" x="548" y="230" width="24" height="80" rx="3"/>
+  <text x="584" y="264" class="p">R2 · 10 kΩ</text>
+  <text x="584" y="283" class="s">Pull-up</text>
+
+  <!-- ATtiny1616 Breakout -->
+  <rect class="box" x="690" y="150" width="200" height="420" rx="10" style="fill:#eef3f8"/>
+  <text x="790" y="182" class="h" text-anchor="middle">ATtiny1616</text>
+  <text x="790" y="202" class="s" text-anchor="middle">Adafruit Breakout #5690</text>
+  <text x="700" y="244" class="p">Vin · 5 V</text>
+  <text x="880" y="244" class="p" text-anchor="end">UPDI</text>
+  <text x="700" y="444" class="p">3 · PA7</text>
+  <text x="880" y="464" class="p" text-anchor="end">7 · PB2 TX</text>
+  <text x="700" y="534" class="p">G · GND</text>
+  <!-- Onboard-LED -->
+  <circle cx="790" cy="305" r="9" fill="#e53935" stroke="#b71c1c" stroke-width="1.5"/>
+  <text x="790" y="336" class="s" text-anchor="middle">Pin 10 · PC0</text>
+  <text x="790" y="354" class="s" text-anchor="middle">rote LED (active-low)</text>
+  <text x="790" y="372" class="s" text-anchor="middle">blitzt bei jeder Flanke</text>
+  <text x="790" y="500" class="s" text-anchor="middle">megaTinyCore · 20 MHz</text>
+  <circle class="pin" cx="690" cy="240" r="6"/>
+  <circle class="pin" cx="890" cy="240" r="6"/>
+  <circle class="pin" cx="690" cy="440" r="6"/>
+  <circle class="pin" cx="890" cy="460" r="6"/>
+  <circle class="pin" cx="690" cy="530" r="6"/>
+
+  <!-- UPDI Friend -->
+  <rect class="box" x="960" y="150" width="220" height="130" rx="10"/>
+  <text x="1010" y="170" class="p" text-anchor="middle">5V</text>
+  <text x="975" y="192" class="h">UPDI Friend</text>
+  <text x="975" y="211" class="s">Programmieren + 5-V-Versorgung</text>
+  <text x="970" y="244" class="p">UPDI</text>
+  <text x="1170" y="259" class="p" text-anchor="end">GND</text>
+  <text x="975" y="268" class="s">USB-C → PC (COM6)</text>
+  <circle class="pin" cx="1010" cy="150" r="6"/>
+  <circle class="pin" cx="960" cy="240" r="6"/>
+  <circle class="pin" cx="1180" cy="255" r="6"/>
+
+  <!-- CP2102N -->
+  <rect class="box" x="960" y="380" width="220" height="140" rx="10"/>
+  <text x="975" y="408" class="h">CP2102N</text>
+  <text x="975" y="427" class="s">Serieller Monitor · 115200 Baud</text>
+  <text x="970" y="464" class="p">RXD</text>
+  <text x="975" y="494" class="s">USB-C → PC (COM7)</text>
+  <text x="1130" y="510" class="p" text-anchor="middle">GND</text>
+  <circle class="pin" cx="960" cy="460" r="6"/>
+  <circle class="pin" cx="1130" cy="520" r="6"/>
+
+  <!-- ===== Hinweise ===== -->
+  <text x="40" y="712" class="t" style="font-weight:700;fill:#c62828">⚠ 12 V nur am Sensor – niemals an einen ATtiny-Pin.</text>
+  <text x="40" y="734" class="t">Der Sensor schaltet nur nach Masse (Open-Collector). Ohne Pull-up hängt Pin 3 in der Luft.</text>
+  <text x="40" y="754" class="t">Pegel an Pin 3: HIGH = 5 V, LOW ≈ 0,45 V (Teiler aus R1 und R2).</text>
+
+  <!-- Legende -->
+  <g class="s" style="fill:#263238">
+    <path class="w v12" d="M40 783 H 70"/><text x="78" y="787">12 V</text>
+    <path class="w v5" d="M140 783 H 170"/><text x="178" y="787">5 V</text>
+    <path class="w gnd" d="M230 783 H 260"/><text x="268" y="787">GND</text>
+    <path class="w sig" d="M330 783 H 360"/><text x="368" y="787">Sensorsignal</text>
+    <path class="w updi" d="M470 783 H 500"/><text x="508" y="787">UPDI (Programmieren)</text>
+    <path class="w tx" d="M660 783 H 690"/><text x="698" y="787">Serial TX → RXD</text>
+  </g>
+</svg>
