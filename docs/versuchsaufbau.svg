@@ -12,6 +12,7 @@
     .sig { stroke: #1e88e5; }
     .updi { stroke: #8e24aa; }
     .tx { stroke: #2e7d32; }
+    .ow { stroke: #795548; }
     .pin { fill: #ffffff; stroke: #37474f; stroke-width: 2; }
     .res { fill: #ffffff; stroke: #37474f; stroke-width: 2.5; }
   </style>
@@ -20,7 +21,7 @@
 
   <!-- Titel -->
   <text x="40" y="48" style="font-size:26px;font-weight:700;fill:#102027">tog-decoder – Versuchsaufbau</text>
-  <text x="40" y="74" class="s" style="font-size:14px">VW-Öltemperatur-/Ölstandsgeber (TOG) am ATtiny1616 · Stand 05.12.2026</text>
+  <text x="40" y="74" class="s" style="font-size:14px">VW-Öltemperatur-/Ölstandsgeber (TOG) am ATtiny1616 · Stand 09.12.2026</text>
 
   <!-- ===== Leitungen (unter den Bauteilen) ===== -->
   <!-- 12 V: Netzteil + -> Sensor -->
@@ -56,9 +57,15 @@
   <path class="w gnd" d="M1180 255 H 1205 V 650"/>
   <path class="w gnd" d="M1130 520 V 650"/>
 
+  <!-- DS18B20: DAT -> Pin 4, GND -> Schiene, VCC -> +5 V -->
+  <path class="w ow" d="M590 520 H 620 V 490 H 690"/>
+  <path class="w gnd" d="M400 625 V 650"/>
+  <path class="w v5" d="M330 600 H 300"/>
+  <text x="294" y="605" class="p" style="fill:#ef6c00" text-anchor="end">+5 V</text>
+
   <!-- Masse-Schiene -->
   <path class="w gnd" d="M50 650 H 1205"/>
-  <text x="60" y="674" class="p">GND – gemeinsame Masse (Netzteil −, Sensor, ATtiny, UPDI Friend, CP2102N)</text>
+  <text x="60" y="674" class="p">GND – gemeinsame Masse (Netzteil −, Sensor, ATtiny, DS18B20, UPDI Friend, CP2102N)</text>
 
   <!-- Verbindungspunkte -->
   <circle cx="560" cy="440" r="6" fill="#1e88e5"/>
@@ -66,6 +73,7 @@
   <circle cx="190" cy="650" r="6" fill="#263238"/>
   <circle cx="650" cy="650" r="6" fill="#263238"/>
   <circle cx="1130" cy="650" r="6" fill="#263238"/>
+  <circle cx="400" cy="650" r="6" fill="#263238"/>
 
   <!-- ===== Bauteile ===== -->
   <!-- Labornetzteil -->
@@ -100,6 +108,19 @@
   <text x="584" y="264" class="p">R2 · 10 kΩ</text>
   <text x="584" y="283" class="s">Pull-up</text>
 
+  <!-- DS18B20 Referenzfühler -->
+  <rect class="box" x="330" y="500" width="260" height="125" rx="10"/>
+  <text x="345" y="527" class="h">DS18B20</text>
+  <text x="345" y="547" class="t">Referenzfühler · 1-Wire</text>
+  <text x="345" y="566" class="s">Adapterplatine mit Pull-up (≈ 3,8 kΩ)</text>
+  <text x="345" y="584" class="s">nur für die Kalibrierung</text>
+  <text x="345" y="604" class="p">VCC</text>
+  <text x="400" y="618" class="p" text-anchor="middle">GND</text>
+  <text x="580" y="524" class="p" text-anchor="end">DAT</text>
+  <circle class="pin" cx="330" cy="600" r="6"/>
+  <circle class="pin" cx="400" cy="625" r="6"/>
+  <circle class="pin" cx="590" cy="520" r="6"/>
+
   <!-- ATtiny1616 Breakout -->
   <rect class="box" x="690" y="150" width="200" height="420" rx="10" style="fill:#eef3f8"/>
   <text x="790" y="182" class="h" text-anchor="middle">ATtiny1616</text>
@@ -108,17 +129,19 @@
   <text x="880" y="244" class="p" text-anchor="end">UPDI</text>
   <text x="700" y="444" class="p">3 · PA7</text>
   <text x="880" y="464" class="p" text-anchor="end">7 · PB2 TX</text>
+  <text x="700" y="494" class="p">4 · PB5</text>
   <text x="700" y="534" class="p">G · GND</text>
   <!-- Onboard-LED -->
   <circle cx="790" cy="305" r="9" fill="#e53935" stroke="#b71c1c" stroke-width="1.5"/>
   <text x="790" y="336" class="s" text-anchor="middle">Pin 10 · PC0</text>
   <text x="790" y="354" class="s" text-anchor="middle">rote LED (active-low)</text>
   <text x="790" y="372" class="s" text-anchor="middle">blitzt bei jeder Flanke</text>
-  <text x="790" y="500" class="s" text-anchor="middle">megaTinyCore · 20 MHz</text>
+  <text x="790" y="408" class="s" text-anchor="middle">megaTinyCore · 20 MHz</text>
   <circle class="pin" cx="690" cy="240" r="6"/>
   <circle class="pin" cx="890" cy="240" r="6"/>
   <circle class="pin" cx="690" cy="440" r="6"/>
   <circle class="pin" cx="890" cy="460" r="6"/>
+  <circle class="pin" cx="690" cy="490" r="6"/>
   <circle class="pin" cx="690" cy="530" r="6"/>
 
   <!-- UPDI Friend -->
@@ -156,5 +179,6 @@
     <path class="w sig" d="M330 783 H 360"/><text x="368" y="787">Sensorsignal</text>
     <path class="w updi" d="M470 783 H 500"/><text x="508" y="787">UPDI (Programmieren)</text>
     <path class="w tx" d="M660 783 H 690"/><text x="698" y="787">Serial TX → RXD</text>
+    <path class="w ow" d="M830 783 H 860"/><text x="868" y="787">1-Wire (DS18B20)</text>
   </g>
 </svg>
