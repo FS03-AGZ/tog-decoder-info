@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<style>.s{font-size:13px;fill:#546e7a}.t{font-size:14px;fill:#263238}.ax{font-size:13px;fill:#546e7a}.grid{stroke:#e6eaee;stroke-width:1}.base{stroke:#90a4ae;stroke-width:1.5}</style>
+<rect width="1240" height="760" fill="#ffffff"/>
+<text x="40" y="48" style="font-size:26px;font-weight:700;fill:#102027">tog-decoder – Temperaturkennlinie</text>
+<text x="40" y="74" class="s" style="font-size:14px">Pulsdauer t3 des TOG 1J0 907 660 B über der Temperatur · Wasserbad · Stand 09.12.2026</text>
+<rect x="609.2" y="150" width="540.8" height="470" fill="#f5f7fa"/>
+<text x="879.6" y="172" class="s" text-anchor="middle">extrapoliert · noch nicht gemessen</text>
+<line class="grid" x1="110.0" y1="150" x2="110.0" y2="620"/>
+<text x="110.0" y="642" class="ax" text-anchor="middle">0</text>
+<line class="grid" x1="179.3" y1="150" x2="179.3" y2="620"/>
+<line class="grid" x1="248.7" y1="150" x2="248.7" y2="620"/>
+<text x="248.7" y="642" class="ax" text-anchor="middle">20</text>
+<line class="grid" x1="318.0" y1="150" x2="318.0" y2="620"/>
+<line class="grid" x1="387.3" y1="150" x2="387.3" y2="620"/>
+<text x="387.3" y="642" class="ax" text-anchor="middle">40</text>
+<line class="grid" x1="456.7" y1="150" x2="456.7" y2="620"/>
+<line class="grid" x1="526.0" y1="150" x2="526.0" y2="620"/>
+<text x="526.0" y="642" class="ax" text-anchor="middle">60</text>
+<line class="grid" x1="595.3" y1="150" x2="595.3" y2="620"/>
+<line class="grid" x1="664.7" y1="150" x2="664.7" y2="620"/>
+<text x="664.7" y="642" class="ax" text-anchor="middle">80</text>
+<line class="grid" x1="734.0" y1="150" x2="734.0" y2="620"/>
+<line class="grid" x1="803.3" y1="150" x2="803.3" y2="620"/>
+<text x="803.3" y="642" class="ax" text-anchor="middle">100</text>
+<line class="grid" x1="872.7" y1="150" x2="872.7" y2="620"/>
+<line class="grid" x1="942.0" y1="150" x2="942.0" y2="620"/>
+<text x="942.0" y="642" class="ax" text-anchor="middle">120</text>
+<line class="grid" x1="1011.3" y1="150" x2="1011.3" y2="620"/>
+<line class="grid" x1="1080.7" y1="150" x2="1080.7" y2="620"/>
+<text x="1080.7" y="642" class="ax" text-anchor="middle">140</text>
+<line class="grid" x1="1150.0" y1="150" x2="1150.0" y2="620"/>
+<text x="1150.0" y="642" class="ax" text-anchor="middle">150</text>
+<line class="grid" x1="110" y1="620.0" x2="1150" y2="620.0"/>
+<line class="grid" x1="110" y1="580.8" x2="1150" y2="580.8"/>
+<line class="grid" x1="110" y1="541.7" x2="1150" y2="541.7"/>
+<line class="grid" x1="110" y1="502.5" x2="1150" y2="502.5"/>
+<line class="grid" x1="110" y1="463.3" x2="1150" y2="463.3"/>
+<line class="grid" x1="110" y1="424.2" x2="1150" y2="424.2"/>
+<line class="grid" x1="110" y1="385.0" x2="1150" y2="385.0"/>
+<line class="grid" x1="110" y1="345.8" x2="1150" y2="345.8"/>
+<line class="grid" x1="110" y1="306.7" x2="1150" y2="306.7"/>
+<line class="grid" x1="110" y1="267.5" x2="1150" y2="267.5"/>
+<line class="grid" x1="110" y1="228.3" x2="1150" y2="228.3"/>
+<line class="grid" x1="110" y1="189.2" x2="1150" y2="189.2"/>
+<line class="grid" x1="110" y1="150.0" x2="1150" y2="150.0"/>
+<line class="base" x1="110" y1="620" x2="1150" y2="620"/>
+<line class="base" x1="110" y1="150" x2="110" y2="620"/>
+<text x="630" y="672" class="t" text-anchor="middle">Temperatur in °C</text>
+<text transform="translate(80 385) rotate(-90)" class="t" text-anchor="middle">Pulsdauer t3  →  länger</text>
+<path d="M110.0 593.3 L116.9 591.5 123.9 589.6 130.8 587.8 137.7 586.0 144.7 584.1 151.6 582.3 158.5 580.4 165.5 578.5 172.4 576.6 179.3 574.7 186.3 572.8 193.2 570.8 200.1 568.9 207.1 566.9 214.0 564.9 220.9 563.0 227.9 561.0 234.8 559.0 241.7 556.9 248.7 554.9 255.6 552.9 262.5 550.8 269.5 548.7 276.4 546.6 283.3 544.6 290.3 542.4 297.2 540.3 304.1 538.2 311.1 536.1 318.0 533.9 324.9 531.7 331.9 529.6 338.8 527.4 345.7 525.2 352.7 522.9 359.6 520.7 366.5 518.5 373.5 516.2 380.4 514.0 387.3 511.7 394.3 509.4 401.2 507.1 408.1 504.8 415.1 502.5 422.0 500.1 428.9 497.8 435.9 495.4 442.8 493.0 449.7 490.6 456.7 488.2 463.6 485.8 470.5 483.4 477.5 481.0 484.4 478.5 491.3 476.1 498.3 473.6 505.2 471.1 512.1 468.6 519.1 466.1 526.0 463.6 532.9 461.1 539.9 458.5 546.8 456.0 553.7 453.4 560.7 450.8 567.6 448.2 574.5 445.6 581.5 443.0 588.4 440.4 595.3 437.7 602.3 435.1 609.2 432.4 " fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<path d="M609.2 432.4 L616.1 429.7 623.1 427.0 630.0 424.3 636.9 421.6 643.9 418.9 650.8 416.2 657.7 413.4 664.7 410.6 671.6 407.9 678.5 405.1 685.5 402.3 692.4 399.5 699.3 396.7 706.3 393.8 713.2 391.0 720.1 388.1 727.1 385.2 734.0 382.4 740.9 379.5 747.9 376.5 754.8 373.6 761.7 370.7 768.7 367.8 775.6 364.8 782.5 361.8 789.5 358.8 796.4 355.8 803.3 352.8 810.3 349.8 817.2 346.8 824.1 343.8 831.1 340.7 838.0 337.6 844.9 334.6 851.9 331.5 858.8 328.4 865.7 325.2 872.7 322.1 879.6 319.0 886.5 315.8 893.5 312.7 900.4 309.5 907.3 306.3 914.3 303.1 921.2 299.9 928.1 296.7 935.1 293.4 942.0 290.2 948.9 286.9 955.9 283.6 962.8 280.4 969.7 277.1 976.7 273.8 983.6 270.4 990.5 267.1 997.5 263.8 1004.4 260.4 1011.3 257.0 1018.3 253.6 1025.2 250.2 1032.1 246.8 1039.1 243.4 1046.0 240.0 1052.9 236.5 1059.9 233.1 1066.8 229.6 1073.7 226.1 1080.7 222.7 1087.6 219.1 1094.5 215.6 1101.5 212.1 1108.4 208.6 1115.3 205.0 1122.3 201.4 1129.2 197.9 1136.1 194.3 1143.1 190.7 1150.0 187.1 " fill="none" stroke="#191919" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="110.0" cy="593.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="318.0" cy="532.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="324.9" cy="531.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="331.9" cy="529.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="338.8" cy="527.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="345.7" cy="525.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="352.7" cy="522.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="359.6" cy="521.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="366.5" cy="518.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="373.5" cy="516.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="380.4" cy="513.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="387.3" cy="511.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="394.3" cy="509.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="401.2" cy="508.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="408.1" cy="506.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="415.1" cy="503.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="422.0" cy="500.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="428.9" cy="498.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="435.9" cy="496.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="442.8" cy="494.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="449.7" cy="491.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="456.7" cy="488.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="463.6" cy="485.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="470.5" cy="483.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="477.5" cy="480.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="484.4" cy="477.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="491.3" cy="475.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="498.3" cy="472.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="505.2" cy="469.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="512.1" cy="467.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="519.1" cy="464.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.0" cy="462.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="532.9" cy="459.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="539.9" cy="457.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="546.8" cy="455.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="553.7" cy="452.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="560.7" cy="450.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="567.6" cy="449.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="574.5" cy="444.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="581.5" cy="441.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="588.4" cy="441.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="595.3" cy="440.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="602.3" cy="436.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="609.2" cy="435.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="122.0" y="613.8" class="s">Eispunkt 0 °C</text>
+<text x="918.1" y="288.7" class="t" text-anchor="end">Ausgleichskurve</text>
+<circle cx="130" cy="112" r="5" fill="#257de0"/><text x="142" y="117" class="t">Messwerte (Mittel je 1 K, Referenz DS18B20)</text>
+<line x1="500" y1="112" x2="530" y2="112" stroke="#191919" stroke-width="2"/><text x="540" y="117" class="t">Ausgleichskurve, Messbereich 0–72 °C</text>
+<line x1="820" y1="112" x2="850" y2="112" stroke="#191919" stroke-width="2" stroke-dasharray="7 6"/><text x="860" y="117" class="t">extrapoliert</text>
+<text x="40" y="725" class="s">Messpunkte: Eispunkt und Abkühlkurve 72 → 30 °C. Abweichung der Messwerte von der Kurve: ca. ±1 K. Werte der Kennlinie nicht veröffentlicht.</text>
+</svg>

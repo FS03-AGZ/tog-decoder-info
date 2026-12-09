@@ -38,13 +38,20 @@ und entschlüsselt wird. Das ist noch nicht die fertige Schaltung fürs Fahrzeug
 
 ![Schaltplan des Versuchsaufbaus](docs/versuchsaufbau.svg)
 
+## Temperaturkennlinie
+
+Gemessen im Wasserbad: Eispunkt und Abkühlkurve. Oberhalb von 72 °C ist die Kurve
+vorerst hochgerechnet.
+
+![Temperaturkennlinie](docs/temperaturkurve.svg)
+
 ## Stand
 
 - [x] Signal des Sensors zuverlässig gemessen und Aufbau entschlüsselt
 - [x] Referenzfühler (DS18B20) eingebunden, Messwerte werden automatisch mitgeschrieben
 - [x] Kalibrierung: Eispunkt (0 °C) gemessen
-- [x] Kalibrierung: Abkühlkurve im Wasserbad 86 → 30 °C (Genauigkeit ca. ±1 K)
-- [ ] Kalibrierung: 80–150 °C im Ölbad
+- [x] Kalibrierung: Abkühlkurve im Wasserbad 72 → 30 °C (Genauigkeit ca. ±1 K)
+- [ ] Kennlinie über 72 °C: vorerst hochgerechnet, später Abgleich im Fahrzeug
 - [ ] Umrechnung in °C auf dem Mikrocontroller
 - [ ] Ausgabe als Spannung 0–5 V für FIS-Control
 - [ ] Schaltung fürs Fahrzeug (Versorgung, Schutzbeschaltung)
