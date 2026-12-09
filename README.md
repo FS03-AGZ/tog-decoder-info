@@ -43,7 +43,7 @@ und entschlüsselt wird. Das ist noch nicht die fertige Schaltung fürs Fahrzeug
 - [x] Signal des Sensors zuverlässig gemessen und Aufbau entschlüsselt
 - [x] Referenzfühler (DS18B20) eingebunden, Messwerte werden automatisch mitgeschrieben
 - [x] Kalibrierung: Eispunkt (0 °C) gemessen
-- [ ] Kalibrierung: Abkühlkurve im Wasserbad bis ca. 80 °C (läuft)
+- [x] Kalibrierung: Abkühlkurve im Wasserbad 86 → 30 °C (Genauigkeit ca. ±1 K)
 - [ ] Kalibrierung: 80–150 °C im Ölbad
 - [ ] Umrechnung in °C auf dem Mikrocontroller
 - [ ] Ausgabe als Spannung 0–5 V für FIS-Control
