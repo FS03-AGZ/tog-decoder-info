@@ -38,6 +38,14 @@ und entschlüsselt wird. Das ist noch nicht die fertige Schaltung fürs Fahrzeug
 
 ![Schaltplan des Versuchsaufbaus](docs/versuchsaufbau.svg)
 
+## Platine fürs Fahrzeug
+
+Eine eigene kleine Platine (55 × 40 mm) für den Einbau ins Auto: Versorgung aus dem
+12-V-Bordnetz mit Schutzbeschaltung, Schraubklemmen für Sensor und Ausgang, je eine LED
+für Betrieb und Sensoraktivität. Dazu kommt ein Gehäuse aus dem 3D-Drucker.
+
+![Platine Rev 0.1 (3D-Ansicht)](docs/platine.png)
+
 ## Temperaturkennlinie
 
 Gemessen im Wasserbad: Eispunkt und Abkühlkurve. Oberhalb von 72 °C ist die Kurve
@@ -52,9 +60,12 @@ vorerst hochgerechnet.
 - [x] Kalibrierung: Eispunkt (0 °C) gemessen
 - [x] Kalibrierung: Abkühlkurve im Wasserbad 72 → 30 °C (Genauigkeit ca. ±1 K)
 - [ ] Kennlinie über 72 °C: vorerst hochgerechnet, später Abgleich im Fahrzeug
-- [ ] Umrechnung in °C auf dem Mikrocontroller
-- [ ] Ausgabe als Spannung 0–5 V für FIS-Control
-- [ ] Schaltung fürs Fahrzeug (Versorgung, Schutzbeschaltung)
+- [x] Umrechnung in °C auf dem Mikrocontroller
+- [x] Ausgabe als Spannung 0–5 V für FIS-Control, auf dem Steckbrett getestet
+- [x] Platine fürs Fahrzeug entworfen (Versorgung, Schutzbeschaltung) und Gehäuse konstruiert
+- [ ] Platine fertigen lassen, bestücken und testen
+- [ ] Gehäuse drucken
+- [ ] Einbau und Test mit FIS-Control im Fahrzeug
 - [ ] später: Ölstand auswerten
 
 ## Rechte
